@@ -80,7 +80,7 @@
     "education": [
       {
         "institution": "Южно-Уральский Государственный Университет",
-        "website": "http://susu.ac.ru",
+        "website": "https://www.susu.ru/",
         "area": "Прикладная математика и физика",
         "degree": "Магистр",
         "startDate": "2005-09-01",
@@ -193,7 +193,7 @@
     {
       "company": "Inventix",
       "position": "Разработчик",
-      "website": "http://inventix.ru",
+      "website": "https://inventix.ru/",
       "startDate": "2013-07-01",
       "endDate": "2014-03-01",
       "summary": "Аутсорсинговые проекты.",
@@ -216,7 +216,7 @@
     {
       "company": "Южно-Уральский Государственный Университет",
       "position": "Лаборант-исследователь / инженер",
-      "website": "http://susu.ac.ru",
+      "website": "https://www.susu.ru/",
       "startDate": "2011-02-01",
       "endDate": "2013-04-01",
       "summary": "",
