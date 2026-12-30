@@ -80,7 +80,7 @@
     "education": [
       {
         "institution": "Южно-Уральский Государственный Университет",
-        "website": "http://susu.ac.ru",
+        "website": "https://www.susu.ru/",
         "area": "Прикладная математика и физика",
         "degree": "Магистр",
         "startDate": "2005-09-01",
@@ -160,10 +160,10 @@
     {
       "company": "Rugion",
       "position": "Разработчик",
-      "website": "http://rugion.ru",
+      "website": "https://shkulevholding.ru/",
       "startDate": "2014-03-01",
       "endDate": "2015-09-01",
-      "summary": "Крупнейшая в России сеть городских порталов (городские СМИ). Работал в команде, отвечающей за новости, городскую афишу, блоги, форумы и мультимедийные сервисы.",
+      "summary": "Крупнейшая в России сеть городских порталов (городские СМИ). В 2015 году Hearst Shkulev Media приобрела 51% Rugion. Работал в команде, отвечающей за новости, городскую афишу, блоги, форумы и мультимедийные сервисы.",
 
       "projects": [
         {
@@ -193,7 +193,7 @@
     {
       "company": "Inventix",
       "position": "Разработчик",
-      "website": "http://inventix.ru",
+      "website": "https://inventix.ru/",
       "startDate": "2013-07-01",
       "endDate": "2014-03-01",
       "summary": "Аутсорсинговые проекты.",
@@ -202,7 +202,7 @@
         {
           "name": "Penny-This",
           "description": "Веб-приложение для генерации небольших интернет-магазинов, отображаемых в iframe или на мобильных устройствах. В том числе занимался генерацией SMS и email-рассылок, а также интеграцией с платёжными системами.",
-          "website": "http://app.penny-this.com",
+          "website": null,
           "tags": [
             "JavaScript",
             "ExtJS",
@@ -216,7 +216,7 @@
     {
       "company": "Южно-Уральский Государственный Университет",
       "position": "Лаборант-исследователь / инженер",
-      "website": "http://susu.ac.ru",
+      "website": "https://www.susu.ru/",
       "startDate": "2011-02-01",
       "endDate": "2013-04-01",
       "summary": "",

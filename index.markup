@@ -1,12 +1,14 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
 	<head>
 		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<link rel="stylesheet" href="./css/main.css">
-		<link rel="stylesheet" href="./css/print.css">
-		<title>{{basics.name}} : Basic HTML resume</title>
+		<link rel="stylesheet" href="./css/site.css">
+		<title>{{basics.name}} — резюме</title>
 	</head>
 	<body class="d__mw u__centerW">
+		<nav><a href="https://bakineugene.github.io/">← На главную</a></nav>
 		<header>
 			<h1>{{basics.name}}</h1>
 			<section class="general">

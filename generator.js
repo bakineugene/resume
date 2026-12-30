@@ -19,7 +19,7 @@
 
   await fse.writeFile(
     RESULT_FILE,
-    Mark.up(template, resumeData)
+    Mark.up(template, resumeData).trim().replace(/[ \t]+$/gm, '') + '\n'
   );
 
   console.log( "The result file was saved as " + RESULT_FILE );
